@@ -1,0 +1,12 @@
+frontend/node_modules/
+frontend/dist/
+backend/target/
+.idea/
+.vscode/
+*.log
+.DS_Store
+artifacts/browser/
+verification/node_modules/
+verification/test-results/
+verification/playwright-report/
+README.md

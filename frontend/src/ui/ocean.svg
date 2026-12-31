@@ -1,0 +1,72 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1440 900" preserveAspectRatio="xMidYMid slice">
+  <defs>
+    <linearGradient id="water" x1="0" y1="0" x2=".2" y2="1">
+      <stop stop-color="#176486"/><stop offset=".43" stop-color="#198ca3"/><stop offset=".78" stop-color="#28b9bd"/><stop offset="1" stop-color="#38d0c5"/>
+    </linearGradient>
+    <radialGradient id="mintGlow" cx="53%" cy="47%" r="66%">
+      <stop stop-color="#8ef4df" stop-opacity=".37"/><stop offset=".53" stop-color="#50d7d1" stop-opacity=".19"/><stop offset="1" stop-color="#0a4b73" stop-opacity=".27"/>
+    </radialGradient>
+    <linearGradient id="floeTop" x1=".05" y1="0" x2=".9" y2="1"><stop stop-color="#f7ffff"/><stop offset=".48" stop-color="#bfeff3"/><stop offset="1" stop-color="#80d6e3"/></linearGradient>
+    <linearGradient id="floeSide" x1="0" y1="0" x2="0" y2="1"><stop stop-color="#69c4d7"/><stop offset="1" stop-color="#18799d"/></linearGradient>
+    <linearGradient id="floeFace" x1="0" y1="0" x2="1" y2=".7"><stop stop-color="#fff"/><stop offset="1" stop-color="#d2f7f6"/></linearGradient>
+    <pattern id="grain" width="67" height="67" patternUnits="userSpaceOnUse">
+      <circle cx="11" cy="21" r="1" fill="#e9ffff" opacity=".14"/><circle cx="49" cy="55" r=".8" fill="#073a60" opacity=".15"/>
+    </pattern>
+    <filter id="floeShadow" x="-30%" y="-40%" width="160%" height="190%"><feGaussianBlur stdDeviation="12"/></filter>
+  </defs>
+  <path fill="url(#water)" d="M0 0h1440v900H0z"/><path fill="url(#mintGlow)" d="M0 0h1440v900H0z"/>
+  <g fill="none" stroke="#d3ffff" stroke-linecap="round">
+    <path d="M-140 175c140-48 235 49 375 0s235-49 375 0 235 49 375 0 235-49 375 0 235 49 375 0" stroke-width="3" opacity=".18"/>
+    <path d="M-105 202c103-32 168 37 270 4s174-36 271-2 178 40 274 3 174-34 274 0 173 36 274 1" stroke-width="1.4" opacity=".25"/>
+    <path d="M-90 674c107-37 194 43 304 2s191-40 300 2 197 36 307 0 191-40 300 1 197 42 306-1" stroke-width="2.5" opacity=".17"/>
+    <path d="M845 734c89-26 155 31 244 0s153-31 244 1 156 29 246-3" stroke-width="1.5" opacity=".22"/>
+    <path d="M70 407q48-27 96 0t96 0 96 0" stroke-width="4" opacity=".16"/>
+    <path d="M1065 326q40-22 80 0t80 0 80 0" stroke-width="3" opacity=".19"/>
+    <path d="M497 122q27-16 54 0t54 0" stroke-width="2" opacity=".23"/>
+    <path d="M1037 540q32-18 64 0t64 0" stroke-width="2" opacity=".24"/>
+  </g>
+  <!-- Chunky fractured floes, kept at the edges so the playfield stays calm. -->
+  <g transform="translate(-84 -62)">
+    <ellipse cx="147" cy="183" rx="195" ry="94" fill="#064b6b" opacity=".25" filter="url(#floeShadow)"/>
+    <path d="m3 126 53-40 74 17 49-28 76 28 37 62-31 54-76 14-56 31-79-16-56-45z" fill="url(#floeSide)" stroke="#58b4cc" stroke-width="3"/>
+    <path d="m3 111 53-40 74 17 49-28 76 28 37 62-31 43-76 12-56 28-79-14-56-42z" fill="url(#floeTop)" stroke="#f5ffff" stroke-width="4"/>
+    <path d="m56 71 21 49 53-32 49-28 1 44-50 50-74-10-53 28" fill="#fff" opacity=".33"/>
+    <path d="m150 88 54 22 48-22 34 62-48 10-36-26-52 22-21-33z" fill="#66c4d7" opacity=".42"/>
+    <path d="m74 127 37 8-14 32-45 12" fill="none" stroke="#fff" stroke-width="4" stroke-linecap="round" opacity=".73"/>
+    <path d="m185 112 14 15 25 4" fill="none" stroke="#fff" stroke-width="3" stroke-linecap="round" opacity=".56"/>
+  </g>
+  <g transform="translate(1240 42) rotate(10)">
+    <ellipse cx="130" cy="152" rx="154" ry="75" fill="#064b6b" opacity=".2" filter="url(#floeShadow)"/>
+    <path d="m-10 61 57-24 64 15 41-22 74 31 23 51-23 43-73 4-42 36-82-9-49-36z" fill="url(#floeSide)"/>
+    <path d="m-10 48 57-24 64 15 41-22 74 31 23 51-23 35-73 4-42 31-82-8-49-31z" fill="url(#floeTop)" stroke="#f7ffff" stroke-width="4"/>
+    <path d="m47 24 16 39 48-24 41-22-5 42-46 44-64-7-49 15" fill="#fff" opacity=".48"/>
+    <path d="m160 17 29 54 38-23 22 51-53 14-37-31-47 26-16-28z" fill="#6ac7d8" opacity=".43"/>
+    <path d="m25 80 39-8 18 18-31 20" fill="none" stroke="#fff" stroke-width="4" stroke-linejoin="round" opacity=".72"/>
+  </g>
+  <g transform="translate(-71 733) rotate(-7)">
+    <ellipse cx="160" cy="111" rx="186" ry="65" fill="#064b6b" opacity=".21" filter="url(#floeShadow)"/>
+    <path d="m5 42 61-30 64 20 48-28 73 33 28 53-43 41-64-7-49 30-76-15-57-37z" fill="url(#floeSide)"/>
+    <path d="m5 28 61-30 64 20 48-28 73 33 28 53-43 33-64-5-49 24-76-12-57-31z" fill="url(#floeTop)" stroke="#f5ffff" stroke-width="4"/>
+    <path d="m66-2 15 39 49-19 48-28-1 41-47 41-65-7-60 10" fill="#fff" opacity=".4"/>
+    <path d="m178-10 21 44 48-11 32 43-49 11-37-24-49 25-15-31z" fill="#65c5d9" opacity=".47"/>
+  </g>
+  <g transform="translate(1257 742) rotate(8)">
+    <ellipse cx="129" cy="90" rx="183" ry="77" fill="#064b6b" opacity=".24" filter="url(#floeShadow)"/>
+    <path d="m-9 51 53-34 66 18 42-28 74 28 32 56-31 46-75 2-44 32-73-17-56-36z" fill="url(#floeSide)"/>
+    <path d="m-9 38 53-34 66 18 42-28 74 28 32 56-31 34-75 1-44 25-73-13-56-31z" fill="url(#floeTop)" stroke="#f5ffff" stroke-width="4"/>
+    <path d="m44 4 17 42 49-24 42-28-2 43-46 37-64-5-60 14" fill="#fff" opacity=".46"/>
+    <path d="m166-6 23 41 46-14 23 47-48 12-39-23-47 28-16-31z" fill="#69c8d9" opacity=".43"/>
+    <path d="m50 57 28-5 22 18-38 13" fill="none" stroke="#fff" stroke-width="4" stroke-linecap="round" opacity=".76"/>
+  </g>
+  <g fill="#efffff">
+    <path d="m359 281 6 13 13 6-13 5-6 14-5-14-14-5 14-6z" opacity=".62"/>
+    <path d="m1082 182 4 9 10 4-10 4-4 10-4-10-10-4 10-4z" opacity=".8"/>
+    <path d="m1101 673 5 11 11 5-11 4-5 12-4-12-12-4 12-5z" opacity=".54"/>
+    <path d="m301 713 3 7 8 3-8 3-3 8-3-8-8-3 8-3z" opacity=".7"/>
+  </g>
+  <g fill="none" stroke="#d6ffff" stroke-linecap="round" opacity=".56">
+    <path d="M211 360q16-10 32 0t32 0" stroke-width="3"/><path d="M1172 438q21-12 42 0t42 0" stroke-width="3"/>
+    <path d="M1024 260q11-7 22 0t22 0" stroke-width="2"/><path d="M333 605q15-9 30 0t30 0" stroke-width="2"/>
+  </g>
+  <path fill="url(#grain)" d="M0 0h1440v900H0z"/>
+</svg>

@@ -1,0 +1,58 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="1030" viewBox="0 0 100 103">
+  <defs>
+    <linearGradient id="wall" x1=".08" y1=".18" x2=".87" y2=".86">
+      <stop stop-color="#8BE8ED"/><stop offset=".2" stop-color="#48BED1"/><stop offset=".52" stop-color="#258BAF"/><stop offset=".82" stop-color="#176B93"/><stop offset="1" stop-color="#12547D"/>
+    </linearGradient>
+    <linearGradient id="wall-light" x1="0" y1="0" x2=".9" y2=".8">
+      <stop stop-color="#E0FFFF"/><stop offset=".42" stop-color="#8DE5ED"/><stop offset="1" stop-color="#41AFC7"/>
+    </linearGradient>
+    <linearGradient id="surface" x1=".12" y1=".04" x2=".82" y2=".98">
+      <stop stop-color="#FBFFFF"/><stop offset=".4" stop-color="#E4FAFD"/><stop offset="1" stop-color="#BCEAF4"/>
+    </linearGradient>
+    <radialGradient id="light" cx=".22" cy=".1" r=".92">
+      <stop stop-color="#FFF" stop-opacity=".84"/><stop offset=".48" stop-color="#FFF" stop-opacity=".13"/><stop offset="1" stop-color="#55B7D2" stop-opacity=".16"/>
+    </radialGradient>
+    <filter id="shadow" x="-18%" y="-15%" width="136%" height="140%">
+      <feGaussianBlur stdDeviation="1.4"/>
+    </filter>
+    <clipPath id="wall-mask"><path d="M.2 50A49.8 49.8 0 0 0 99.8 50v3a49.8 49.8 0 0 1-99.6 0Z"/></clipPath>
+    <clipPath id="top-mask"><circle cx="50" cy="50" r="49.75"/></clipPath>
+  </defs>
+
+  <ellipse cx="51" cy="53.8" rx="49.5" ry="47.5" fill="#0A2D4A" opacity=".18" filter="url(#shadow)"/>
+  <path d="M.2 50A49.8 49.8 0 0 0 99.8 50v3a49.8 49.8 0 0 1-99.6 0Z" fill="url(#wall)" stroke="#134F72" stroke-width=".3"/>
+
+  <!-- Faceted glacial slices stay within the smooth, uninterrupted outer contour. -->
+  <g clip-path="url(#wall-mask)">
+    <path d="M0 55 7 70 13 82 19 90 19 93 13 85 7 73 0 58Z" fill="#8DE8EC" opacity=".7"/>
+    <path d="M7 70 13 82 19 90 26 95 26 98 19 93 13 85 7 73Z" fill="#39B9D0" opacity=".78"/>
+    <path d="M19 90 26 95 34 98 34 101 26 98 19 93Z" fill="#1E80A8" opacity=".82"/>
+    <path d="M34 98 42 99.5 42 102.5 34 101Z" fill="#58C8D5" opacity=".74"/>
+    <path d="M42 99.5 50 100 50 103 42 102.5Z" fill="#2C99B9" opacity=".92"/>
+    <path d="M50 100 58 99.5 58 102.5 50 103Z" fill="#63D5DA" opacity=".72"/>
+    <path d="M58 99.5 66 98 66 101 58 102.5Z" fill="#2083A9" opacity=".9"/>
+    <path d="M66 98 74 95 74 98 66 101Z" fill="#49BFD0" opacity=".78"/>
+    <path d="M74 95 81 90 81 93 74 98Z" fill="#176B92" opacity=".9"/>
+    <path d="M81 90 87 82 87 85 81 93Z" fill="#42B5CC" opacity=".8"/>
+    <path d="M87 82 93 70 93 73 87 85Z" fill="#83E5E8" opacity=".66"/>
+    <path d="M93 70 100 55 100 58 93 73Z" fill="#237EA3" opacity=".78"/>
+    <path d="M11 80 17 86 14 88 9 83Z" fill="#D8FFFF" opacity=".8"/>
+    <path d="M28 94 35 97 31 99 25 96Z" fill="#A8F5F1" opacity=".76"/>
+    <path d="M54 100 61 99 59 102 53 103Z" fill="#D4FFFF" opacity=".8"/>
+    <path d="M75 94 82 89 80 93 73 97Z" fill="#A0F2F0" opacity=".7"/>
+    <path d="M15 90 24 95m20 5 8 .5m23-5 7-5" fill="none" stroke="#D3FFFF" stroke-opacity=".66" stroke-width=".45" stroke-linecap="round"/>
+  </g>
+
+  <circle cx="50" cy="50" r="49.75" fill="url(#surface)" stroke="#FFFFFF" stroke-width=".75"/>
+  <circle cx="50" cy="50" r="47.7" fill="url(#light)"/>
+  <circle cx="50" cy="50" r="46.2" fill="none" stroke="#7CCFDF" stroke-opacity=".4" stroke-width=".38"/>
+  <g clip-path="url(#top-mask)" fill="none" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M7 28c4 2 7 5 9 10l-5 5m5-5 7-2m-7 2-1 7" stroke="#7ACEDF" stroke-opacity=".43" stroke-width=".55"/>
+    <path d="M83 19c-5 3-8 8-9 13l5 4m-5-4-7 1m7-1 1-6" stroke="#8AD8E5" stroke-opacity=".34" stroke-width=".5"/>
+    <path d="M12 75c5-2 9-7 11-12m-3 6 5 2m-5-2-5-2" stroke="#84D1E0" stroke-opacity=".35" stroke-width=".52"/>
+    <path d="M85 72c-5 1-9 4-12 9m5-4 2 5m-2-5 5-3" stroke="#7CCBDD" stroke-opacity=".36" stroke-width=".5"/>
+  </g>
+  <path d="M12 23C23 7 42 .5 61 1.8" fill="none" stroke="#FFF" stroke-opacity=".8" stroke-width="1" stroke-linecap="round"/>
+  <path d="M16 20c8-9 17-13 26-14" fill="none" stroke="#FFF" stroke-opacity=".38" stroke-width=".42" stroke-linecap="round"/>
+  <circle cx="24" cy="14" r=".65" fill="#FFF" opacity=".8"/>
+</svg>
